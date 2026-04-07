@@ -1,2 +1,2 @@
-# biodata_lab2
+# bigdata_lab2
 Hadoop/spark
